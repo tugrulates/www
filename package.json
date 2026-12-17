@@ -18,7 +18,7 @@
     "@types/react-dom": "^19.2.3",
     "@types/react": "^19.2.14",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/functions": "^3.4.3",
+    "@vercel/functions": "^4.0.0",
     "@vercel/speed-insights": "^2.0.0",
     "astro": "7.4.14",
     "astro-icon": "^1.1.5",
